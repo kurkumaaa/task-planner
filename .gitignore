@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+client/build/
+tasks.db
+tasks.db-journal
+.env
+.DS_Store
+*.log
+
